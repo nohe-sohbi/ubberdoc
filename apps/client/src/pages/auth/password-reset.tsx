@@ -4,7 +4,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { useVerifyUserTokenQuery } from "@/features/auth/queries/auth-query";
 import { Button, Container, Group, Text } from "@mantine/core";
 import APP_ROUTE from "@/lib/app-route";
-import {getAppName} from "@/lib/config.ts";
+import { getAppName } from "@/lib/config.ts";
 
 export default function PasswordReset() {
   const [searchParams] = useSearchParams();

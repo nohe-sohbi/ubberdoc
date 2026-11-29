@@ -3,7 +3,7 @@ import { SetupWorkspaceForm } from "@/features/auth/components/setup-workspace-f
 import { Helmet } from "react-helmet-async";
 import React, { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import {getAppName} from "@/lib/config.ts";
+import { getAppName } from "@/lib/config.ts";
 
 export default function SetupWorkspace() {
   const {

@@ -45,10 +45,9 @@ $ npm run start:dev
 $ npm run start:prod
 ```
 
-
 ## Migrations
 
-```bash
+````bash
 # This creates a new empty migration file named 'init'
 $ npm run migration:create --name=init
 
@@ -80,7 +79,7 @@ $ npm run test:e2e
 
 # test coverage
 $ npm run test:cov
-```
+````
 
 ## Support
 

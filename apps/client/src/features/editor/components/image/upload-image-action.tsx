@@ -1,7 +1,7 @@
 import { handleImageUpload } from "@docmost/editor-ext";
 import { uploadFile } from "@/features/page/services/page-service.ts";
 import { notifications } from "@mantine/notifications";
-import {getFileUploadSizeLimit} from "@/lib/config.ts";
+import { getFileUploadSizeLimit } from "@/lib/config.ts";
 import { formatBytes } from "@/lib";
 
 export const uploadImageAction = handleImageUpload({

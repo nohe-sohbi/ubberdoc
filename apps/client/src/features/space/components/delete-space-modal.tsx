@@ -1,10 +1,10 @@
-import { Button, Divider, Group, Modal, Text, TextInput } from '@mantine/core';
-import { useDisclosure } from '@mantine/hooks';
-import { useDeleteSpaceMutation } from '../queries/space-query';
-import { useField } from '@mantine/form';
-import { ISpace } from '../types/space.types';
-import { useNavigate } from 'react-router-dom';
-import APP_ROUTE from '@/lib/app-route';
+import { Button, Divider, Group, Modal, Text, TextInput } from "@mantine/core";
+import { useDisclosure } from "@mantine/hooks";
+import { useDeleteSpaceMutation } from "../queries/space-query";
+import { useField } from "@mantine/form";
+import { ISpace } from "../types/space.types";
+import { useNavigate } from "react-router-dom";
+import APP_ROUTE from "@/lib/app-route";
 
 interface DeleteSpaceModalProps {
   space: ISpace;
@@ -16,12 +16,12 @@ export default function DeleteSpaceModal({ space }: DeleteSpaceModalProps) {
   const navigate = useNavigate();
 
   const confirmNameField = useField({
-    initialValue: '',
+    initialValue: "",
     validateOnChange: true,
     validate: (value) =>
       value.trim().toLowerCase() === space.name.trim().toLocaleLowerCase()
         ? null
-        : 'Names do not match',
+        : "Names do not match",
   });
 
   const handleDelete = async () => {
@@ -38,7 +38,7 @@ export default function DeleteSpaceModal({ space }: DeleteSpaceModalProps) {
       await deleteSpaceMutation.mutateAsync({ id: space.id, slug: space.slug });
       navigate(APP_ROUTE.HOME);
     } catch (error) {
-      console.error('Failed to delete space', error);
+      console.error("Failed to delete space", error);
     }
   };
 
@@ -59,10 +59,10 @@ export default function DeleteSpaceModal({ space }: DeleteSpaceModalProps) {
           deleted irreversibly.
         </Text>
         <Text mt="sm">
-          Type the space name{' '}
+          Type the space name{" "}
           <Text span fw={500}>
             '{space.name}'
-          </Text>{' '}
+          </Text>{" "}
           to confirm your action.
         </Text>
         <TextInput

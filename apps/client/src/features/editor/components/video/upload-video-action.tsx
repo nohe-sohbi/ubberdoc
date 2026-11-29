@@ -1,8 +1,8 @@
 import { handleVideoUpload } from "@docmost/editor-ext";
 import { uploadFile } from "@/features/page/services/page-service.ts";
 import { notifications } from "@mantine/notifications";
-import {getFileUploadSizeLimit} from "@/lib/config.ts";
-import {formatBytes} from "@/lib";
+import { getFileUploadSizeLimit } from "@/lib/config.ts";
+import { formatBytes } from "@/lib";
 
 export const uploadVideoAction = handleVideoUpload({
   onUpload: async (file: File, pageId: string): Promise<any> => {
@@ -31,4 +31,3 @@ export const uploadVideoAction = handleVideoUpload({
     return true;
   },
 });
-

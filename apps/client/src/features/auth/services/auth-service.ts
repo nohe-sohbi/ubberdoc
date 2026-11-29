@@ -22,14 +22,14 @@ export async function register(data: IRegister): Promise<ITokenResponse> {
 }*/
 
 export async function changePassword(
-  data: IChangePassword
+  data: IChangePassword,
 ): Promise<IChangePassword> {
   const req = await api.post<IChangePassword>("/auth/change-password", data);
   return req.data;
 }
 
 export async function setupWorkspace(
-  data: ISetupWorkspace
+  data: ISetupWorkspace,
 ): Promise<ITokenResponse> {
   const req = await api.post<ITokenResponse>("/auth/setup", data);
   return req.data;
@@ -40,7 +40,7 @@ export async function forgotPassword(data: IForgotPassword): Promise<void> {
 }
 
 export async function passwordReset(
-  data: IPasswordReset
+  data: IPasswordReset,
 ): Promise<ITokenResponse> {
   const req = await api.post<any>("/auth/password-reset", data);
   return req.data;

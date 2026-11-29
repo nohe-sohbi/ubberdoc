@@ -44,11 +44,11 @@ apps/client/src/features/editor/
 
 ```typescript
 // mistral-extension.ts
-import { Node, mergeAttributes } from '@tiptap/core';
-import { ReactNodeViewRenderer } from '@tiptap/react';
-import YourModal from '../components/your-modal/YourModal';
+import { Node, mergeAttributes } from "@tiptap/core";
+import { ReactNodeViewRenderer } from "@tiptap/react";
+import YourModal from "../components/your-modal/YourModal";
 
-declare module '@tiptap/core' {
+declare module "@tiptap/core" {
   interface Commands<ReturnType> {
     yourFeature: {
       setYourFeature: () => ReturnType;
@@ -57,8 +57,8 @@ declare module '@tiptap/core' {
 }
 
 export const YourFeatureBlock = Node.create({
-  name: 'yourFeatureBlock',
-  group: 'block',
+  name: "yourFeatureBlock",
+  group: "block",
   atom: true,
   draggable: true,
 
@@ -66,10 +66,10 @@ export const YourFeatureBlock = Node.create({
     return {
       // Définir les attributs nécessaires
       attributeOne: {
-        default: '',
+        default: "",
       },
       attributeTwo: {
-        default: '',
+        default: "",
       },
     };
   },
@@ -83,8 +83,8 @@ export const YourFeatureBlock = Node.create({
             .insertContent({
               type: this.name,
               attrs: {
-                attributeOne: '',
-                attributeTwo: '',
+                attributeOne: "",
+                attributeTwo: "",
               },
             })
             .focus()
@@ -106,7 +106,10 @@ export const YourFeatureBlock = Node.create({
   },
 
   renderHTML({ HTMLAttributes }) {
-    return ['div', mergeAttributes({ 'data-type': 'your-feature-block' }, HTMLAttributes)];
+    return [
+      "div",
+      mergeAttributes({ "data-type": "your-feature-block" }, HTMLAttributes),
+    ];
   },
 });
 ```
@@ -218,7 +221,7 @@ export default function YourModal(props: NodeViewProps) {
 
 ```typescript
 // extensions.ts
-import { YourFeatureBlock } from './your-feature-extension';
+import { YourFeatureBlock } from "./your-feature-extension";
 
 export const mainExtensions = [
   // ...autres extensions
@@ -229,16 +232,19 @@ export const mainExtensions = [
 ## Bonnes pratiques
 
 1. **Gestion de l'état**
+
    - Utilisez les attributs du nœud pour stocker les données persistantes
    - Gérez l'état local avec `useState` pour l'UI temporaire
    - Évitez les effets de bord non nécessaires
 
 2. **Performance**
+
    - Évitez les mises à jour inutiles des attributs
    - Utilisez `useMemo` et `useCallback` pour les fonctions coûteuses
    - Optimisez les rendus avec une granularité appropriée des composants
 
 3. **UX**
+
    - Suivez les patterns existants (comme Math Block)
    - Gérez correctement le focus et la navigation au clavier
    - Fournissez des retours visuels clairs
@@ -253,14 +259,17 @@ export const mainExtensions = [
 ### Problèmes courants
 
 1. **Le bloc disparaît après création**
+
    - Vérifiez que `addAttributes` est correctement défini
    - Assurez-vous que les attributs par défaut sont initialisés
 
 2. **Le Popover ne s'ouvre pas**
+
    - Vérifiez la condition `opened` du Popover
    - Assurez-vous que `isEditing` est correctement géré
 
 3. **Les mises à jour ne sont pas persistantes**
+
    - Utilisez `updateAttributes` pour mettre à jour les attributs du nœud
    - Vérifiez que les attributs sont correctement définis dans l'extension
 
@@ -280,6 +289,7 @@ export const mainExtensions = [
 L'ajout d'une nouvelle fonctionnalité nécessite une compréhension approfondie de TipTap et de React. Suivez ce guide étape par étape et référez-vous aux implémentations existantes comme Math Block ou Mistral AI pour des exemples concrets.
 
 N'oubliez pas de :
+
 - Tester exhaustivement votre fonctionnalité
 - Documenter votre code
 - Suivre les conventions du projet

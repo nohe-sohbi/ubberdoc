@@ -4,7 +4,10 @@
     height: auto;
   }
 
-  .node-image, .node-video, .node-excalidraw, .node-drawio {
+  .node-image,
+  .node-video,
+  .node-excalidraw,
+  .node-drawio {
     &.ProseMirror-selectednode {
       outline: none;
     }
@@ -34,4 +37,3 @@
     line-height: var(--mantine-line-height-md);
   }
 }
-

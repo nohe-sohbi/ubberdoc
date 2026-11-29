@@ -1,11 +1,11 @@
-import {Table, Group, Text, Anchor} from "@mantine/core";
-import {useGetGroupsQuery} from "@/features/group/queries/group-query";
+import { Table, Group, Text, Anchor } from "@mantine/core";
+import { useGetGroupsQuery } from "@/features/group/queries/group-query";
 import React from "react";
-import {Link} from "react-router-dom";
-import {IconGroupCircle} from "@/components/icons/icon-people-circle.tsx";
+import { Link } from "react-router-dom";
+import { IconGroupCircle } from "@/components/icons/icon-people-circle.tsx";
 
 export default function GroupList() {
-  const {data, isLoading} = useGetGroupsQuery();
+  const { data, isLoading } = useGetGroupsQuery();
 
   return (
     <>
@@ -34,7 +34,7 @@ export default function GroupList() {
                       to={`/settings/groups/${group.id}`}
                     >
                       <Group gap="sm" wrap="nowrap">
-                        <IconGroupCircle/>
+                        <IconGroupCircle />
                         <div>
                           <Text fz="sm" fw={500} lineClamp={1}>
                             {group.name}
@@ -54,7 +54,7 @@ export default function GroupList() {
                       style={{
                         cursor: "pointer",
                         color: "var(--mantine-color-text)",
-                        whiteSpace: "nowrap"
+                        whiteSpace: "nowrap",
                       }}
                       component={Link}
                       to={`/settings/groups/${group.id}`}

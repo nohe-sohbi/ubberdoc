@@ -16,7 +16,7 @@ export const ForgotPasswordEmail = ({ username, resetLink }: Props) => {
         <Text style={paragraph}>
           We received a request from you to reset your password.
         </Text>
-          <Link href={resetLink}> Click here to set a new password</Link>
+        <Link href={resetLink}> Click here to set a new password</Link>
         <Text style={paragraph}>
           If you did not request a password reset, please ignore this email.
         </Text>

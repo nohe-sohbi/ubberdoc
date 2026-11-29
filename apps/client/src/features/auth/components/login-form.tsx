@@ -9,7 +9,6 @@ import {
   Button,
   PasswordInput,
   Box,
-
   Anchor,
 } from "@mantine/core";
 import classes from "./auth.module.css";

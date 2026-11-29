@@ -1,19 +1,19 @@
-import { Extension } from '@tiptap/core';
-import { Plugin, PluginKey } from '@tiptap/pm/state';
-import { Decoration, DecorationSet } from '@tiptap/pm/view';
-import { mistralService } from '../services/mistral-service';
+import { Extension } from "@tiptap/core";
+import { Plugin, PluginKey } from "@tiptap/pm/state";
+import { Decoration, DecorationSet } from "@tiptap/pm/view";
+import { mistralService } from "../services/mistral-service";
 
 export const MistralAutocomplete = Extension.create({
-  name: 'mistralAutocomplete',
+  name: "mistralAutocomplete",
 
   addProseMirrorPlugins() {
     let timeout: NodeJS.Timeout;
     let activeCompletion: string | null = null;
-    
+
     return [
       new Plugin({
-        key: new PluginKey('mistralAutocomplete'),
-        
+        key: new PluginKey("mistralAutocomplete"),
+
         state: {
           init() {
             return DecorationSet.empty;
@@ -33,14 +33,14 @@ export const MistralAutocomplete = Extension.create({
             }
 
             // If we have an active completion and user presses Tab
-            if (activeCompletion && event.key === 'Tab') {
+            if (activeCompletion && event.key === "Tab") {
               event.preventDefault();
-              
+
               if (activeCompletion) {
                 const { state } = view;
                 const { tr } = state;
                 const pos = state.selection.from;
-                
+
                 view.dispatch(tr.insertText(activeCompletion));
                 activeCompletion = null;
                 return true;
@@ -58,28 +58,31 @@ export const MistralAutocomplete = Extension.create({
               if (!currentNode) return;
 
               const currentText = currentNode.textContent;
-              
+
               try {
                 // Get completion from Mistral
-                const completion = await mistralService.getCompletion(currentText);
-                
+                const completion =
+                  await mistralService.getCompletion(currentText);
+
                 // Store the completion
                 activeCompletion = completion;
-                
+
                 // Show completion as a decoration
                 const decorations = DecorationSet.create(doc, [
                   Decoration.widget(from, () => {
-                    const span = document.createElement('span');
-                    span.className = 'mistral-completion';
-                    span.style.opacity = '0.5';
+                    const span = document.createElement("span");
+                    span.className = "mistral-completion";
+                    span.style.opacity = "0.5";
                     span.textContent = completion;
                     return span;
                   }),
                 ]);
 
-                view.dispatch(view.state.tr.setMeta('mistralAutocomplete', decorations));
+                view.dispatch(
+                  view.state.tr.setMeta("mistralAutocomplete", decorations),
+                );
               } catch (error) {
-                console.error('Error getting completion:', error);
+                console.error("Error getting completion:", error);
               }
             }, 500); // Wait 500ms after last keystroke
 

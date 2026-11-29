@@ -37,8 +37,8 @@ export function PasswordResetForm({ resetToken }: PasswordResetFormProps) {
   async function onSubmit(data: IPasswordReset) {
     await passwordReset({
       token: resetToken,
-      newPassword: data.newPassword
-    })
+      newPassword: data.newPassword,
+    });
   }
 
   return (

@@ -7,4 +7,3 @@ export { GoogleDriveIcon } from "./google-drive-icon.tsx";
 export { FramerIcon } from "./framer-icon.tsx";
 export { LoomIcon } from "./loom-icon.tsx";
 export { YoutubeIcon } from "./youtube-icon.tsx";
-

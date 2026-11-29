@@ -11,7 +11,8 @@
       border: 1px solid
         light-dark(var(--mantine-color-gray-3), var(--mantine-color-gray-7));
 
-      [data-type="detailsSummary"] {}
+      [data-type="detailsSummary"] {
+      }
     }
 
     [data-type="detailsButton"] {
