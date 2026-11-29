@@ -6,11 +6,14 @@ import { TokenService } from './services/token.service';
 @Module({
   imports: [
     JwtModule.registerAsync({
-      useFactory: async (environmentService: EnvironmentService): Promise<JwtModuleOptions> => {
+      useFactory: async (
+        environmentService: EnvironmentService,
+      ): Promise<JwtModuleOptions> => {
         return {
           secret: environmentService.getAppSecret(),
           signOptions: {
-            expiresIn: environmentService.getJwtTokenExpiresIn() as JwtSignOptions['expiresIn'],
+            expiresIn:
+              environmentService.getJwtTokenExpiresIn() as JwtSignOptions['expiresIn'],
             issuer: 'Docmost',
           },
         };

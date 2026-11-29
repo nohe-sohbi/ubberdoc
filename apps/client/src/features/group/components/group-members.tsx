@@ -1,20 +1,20 @@
-import {Group, Table, Text, Badge, Menu, ActionIcon} from "@mantine/core";
+import { Group, Table, Text, Badge, Menu, ActionIcon } from "@mantine/core";
 import {
   useGroupMembersQuery,
   useRemoveGroupMemberMutation,
 } from "@/features/group/queries/group-query";
-import {useParams} from "react-router-dom";
+import { useParams } from "react-router-dom";
 import React from "react";
-import {IconDots} from "@tabler/icons-react";
-import {modals} from "@mantine/modals";
-import {CustomAvatar} from "@/components/ui/custom-avatar.tsx";
+import { IconDots } from "@tabler/icons-react";
+import { modals } from "@mantine/modals";
+import { CustomAvatar } from "@/components/ui/custom-avatar.tsx";
 import useUserRole from "@/hooks/use-user-role.tsx";
 
 export default function GroupMembersList() {
-  const {groupId} = useParams();
-  const {data, isLoading} = useGroupMembersQuery(groupId);
+  const { groupId } = useParams();
+  const { data, isLoading } = useGroupMembersQuery(groupId);
   const removeGroupMember = useRemoveGroupMemberMutation();
-  const {isAdmin} = useUserRole();
+  const { isAdmin } = useUserRole();
 
   const onRemove = async (userId: string) => {
     const memberToRemove = {
@@ -34,8 +34,8 @@ export default function GroupMembersList() {
         </Text>
       ),
       centered: true,
-      labels: {confirm: "Delete", cancel: "Cancel"},
-      confirmProps: {color: "red"},
+      labels: { confirm: "Delete", cancel: "Cancel" },
+      confirmProps: { color: "red" },
       onConfirm: () => onRemove(userId),
     });
 
@@ -57,7 +57,10 @@ export default function GroupMembersList() {
                 <Table.Tr key={index}>
                   <Table.Td>
                     <Group gap="sm">
-                      <CustomAvatar avatarUrl={user.avatarUrl} name={user.name}/>
+                      <CustomAvatar
+                        avatarUrl={user.avatarUrl}
+                        name={user.name}
+                      />
                       <div>
                         <Text fz="sm" fw={500}>
                           {user.name}
@@ -85,7 +88,7 @@ export default function GroupMembersList() {
                       >
                         <Menu.Target>
                           <ActionIcon variant="subtle" c="gray">
-                            <IconDots size={20} stroke={2}/>
+                            <IconDots size={20} stroke={2} />
                           </ActionIcon>
                         </Menu.Target>
 

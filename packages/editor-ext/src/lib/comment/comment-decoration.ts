@@ -1,9 +1,9 @@
-import { Plugin, PluginKey } from '@tiptap/pm/state';
-import { Decoration, DecorationSet } from '@tiptap/pm/view';
-import { commentDecorationMetaKey, commentMarkClass } from './comment';
+import { Plugin, PluginKey } from "@tiptap/pm/state";
+import { Decoration, DecorationSet } from "@tiptap/pm/view";
+import { commentDecorationMetaKey, commentMarkClass } from "./comment";
 
 export function commentDecoration(): Plugin {
-  const commentDecorationPlugin = new PluginKey('commentDecoration');
+  const commentDecorationPlugin = new PluginKey("commentDecoration");
 
   return new Plugin({
     key: commentDecorationPlugin,
@@ -16,7 +16,9 @@ export function commentDecoration(): Plugin {
 
         if (decorationMeta) {
           const { from, to } = tr.selection;
-          const decoration = Decoration.inline(from, to, { class: commentMarkClass });
+          const decoration = Decoration.inline(from, to, {
+            class: commentMarkClass,
+          });
           return DecorationSet.create(tr.doc, [decoration]);
         } else if (decorationMeta === false) {
           return DecorationSet.empty;

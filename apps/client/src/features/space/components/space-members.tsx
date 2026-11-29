@@ -1,21 +1,21 @@
-import {Group, Table, Text, Menu, ActionIcon} from "@mantine/core";
+import { Group, Table, Text, Menu, ActionIcon } from "@mantine/core";
 import React from "react";
-import {IconDots} from "@tabler/icons-react";
-import {modals} from "@mantine/modals";
-import {CustomAvatar} from "@/components/ui/custom-avatar.tsx";
+import { IconDots } from "@tabler/icons-react";
+import { modals } from "@mantine/modals";
+import { CustomAvatar } from "@/components/ui/custom-avatar.tsx";
 import {
   useChangeSpaceMemberRoleMutation,
   useRemoveSpaceMemberMutation,
   useSpaceMembersQuery,
 } from "@/features/space/queries/space-query.ts";
-import {IconGroupCircle} from "@/components/icons/icon-people-circle.tsx";
-import {IRemoveSpaceMember} from "@/features/space/types/space.types.ts";
+import { IconGroupCircle } from "@/components/icons/icon-people-circle.tsx";
+import { IRemoveSpaceMember } from "@/features/space/types/space.types.ts";
 import RoleSelectMenu from "@/components/ui/role-select-menu.tsx";
 import {
   getSpaceRoleLabel,
   spaceRoleData,
 } from "@/features/space/types/space-role-data.ts";
-import {formatMemberCount} from "@/lib";
+import { formatMemberCount } from "@/lib";
 
 type MemberType = "user" | "group";
 
@@ -25,10 +25,10 @@ interface SpaceMembersProps {
 }
 
 export default function SpaceMembersList({
-                                           spaceId,
-                                           readOnly,
-                                         }: SpaceMembersProps) {
-  const {data, isLoading} = useSpaceMembersQuery(spaceId);
+  spaceId,
+  readOnly,
+}: SpaceMembersProps) {
+  const { data, isLoading } = useSpaceMembersQuery(spaceId);
   const removeSpaceMember = useRemoveSpaceMemberMutation();
   const changeSpaceMemberRoleMutation = useChangeSpaceMemberRoleMutation();
 
@@ -87,8 +87,8 @@ export default function SpaceMembersList({
         </Text>
       ),
       centered: true,
-      labels: {confirm: "Remove", cancel: "Cancel"},
-      confirmProps: {color: "red"},
+      labels: { confirm: "Remove", cancel: "Cancel" },
+      confirmProps: { color: "red" },
       onConfirm: () => onRemove(memberId, type),
     });
 
@@ -117,7 +117,7 @@ export default function SpaceMembersList({
                         />
                       )}
 
-                      {member.type === "group" && <IconGroupCircle/>}
+                      {member.type === "group" && <IconGroupCircle />}
 
                       <div>
                         <Text fz="sm" fw={500}>
@@ -161,7 +161,7 @@ export default function SpaceMembersList({
                       >
                         <Menu.Target>
                           <ActionIcon variant="subtle" c="gray">
-                            <IconDots size={20} stroke={2}/>
+                            <IconDots size={20} stroke={2} />
                           </ActionIcon>
                         </Menu.Target>
 

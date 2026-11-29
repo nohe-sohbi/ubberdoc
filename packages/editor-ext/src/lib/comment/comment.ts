@@ -121,7 +121,7 @@ export const Comment = Mark.create<ICommentOptions, ICommentStorage>({
       return [
         "span",
         mergeAttributes(this.options.HTMLAttributes, HTMLAttributes, {
-          class: 'comment-mark',
+          class: "comment-mark",
           "data-comment-id": commentId,
         }),
         0,

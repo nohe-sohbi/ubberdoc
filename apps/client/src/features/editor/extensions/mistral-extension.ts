@@ -1,8 +1,8 @@
-import { Node, mergeAttributes } from '@tiptap/core';
-import { ReactNodeViewRenderer } from '@tiptap/react';
-import MistralModal from '../components/mistral-modal/MistralModal';
+import { Node, mergeAttributes } from "@tiptap/core";
+import { ReactNodeViewRenderer } from "@tiptap/react";
+import MistralModal from "../components/mistral-modal/MistralModal";
 
-declare module '@tiptap/core' {
+declare module "@tiptap/core" {
   interface Commands<ReturnType> {
     mistralBlock: {
       setMistralBlock: () => ReturnType;
@@ -11,18 +11,18 @@ declare module '@tiptap/core' {
 }
 
 export const MistralBlock = Node.create({
-  name: 'mistralBlock',
-  group: 'block',
+  name: "mistralBlock",
+  group: "block",
   atom: true,
   draggable: true,
 
   addAttributes() {
     return {
       prompt: {
-        default: '',
+        default: "",
       },
       completion: {
-        default: '',
+        default: "",
       },
     };
   },
@@ -36,8 +36,8 @@ export const MistralBlock = Node.create({
             .insertContent({
               type: this.name,
               attrs: {
-                prompt: '',
-                completion: '',
+                prompt: "",
+                completion: "",
               },
             })
             .focus()
@@ -59,6 +59,9 @@ export const MistralBlock = Node.create({
   },
 
   renderHTML({ HTMLAttributes }) {
-    return ['div', mergeAttributes({ 'data-type': 'mistral-block' }, HTMLAttributes)];
+    return [
+      "div",
+      mergeAttributes({ "data-type": "mistral-block" }, HTMLAttributes),
+    ];
   },
 });

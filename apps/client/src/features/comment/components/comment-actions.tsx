@@ -1,4 +1,4 @@
-import { Button, Group } from '@mantine/core';
+import { Button, Group } from "@mantine/core";
 
 type CommentActionsProps = {
   onSave: () => void;
@@ -8,7 +8,9 @@ type CommentActionsProps = {
 function CommentActions({ onSave, isLoading }: CommentActionsProps) {
   return (
     <Group justify="flex-end" pt={2} wrap="nowrap">
-      <Button size="compact-sm" loading={isLoading} onClick={onSave}>Save</Button>
+      <Button size="compact-sm" loading={isLoading} onClick={onSave}>
+        Save
+      </Button>
     </Group>
   );
 }
