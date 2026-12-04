@@ -13,7 +13,7 @@ overrides:
   lodash: 4.18.0
   lodash-es: 4.18.0
   browserslist: 4.28.7
-  cross-spawn: 7.0.5
+  cross-spawn: 7.1.0
   dompurify: 3.4.17
   engine.io: 6.6.11
   fast-uri: 2.4.6
@@ -39,6 +39,8 @@ overrides:
   path-to-regexp@^6.0.0: 6.3.0
   prosemirror-model: 1.25.13
   socket.io: 4.8.4
+  next: 15.5.28
+  shell-quote: 1.11.0
 
 patchedDependencies:
   react-arborist@3.4.0:
@@ -201,7 +203,7 @@ importers:
     devDependencies:
       "@nx/js":
         specifier: 19.6.3
-        version: 19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))(typescript@6.0.3)
+        version: 19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))(typescript@6.0.3)
       "@types/bytes":
         specifier: ^3.1.4
         version: 3.1.4
@@ -213,7 +215,7 @@ importers:
         version: 8.2.2
       nx:
         specifier: 19.6.3
-        version: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
+        version: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
       tsx:
         specifier: ^4.19.0
         version: 4.19.0
@@ -545,7 +547,7 @@ importers:
     devDependencies:
       "@nestjs/cli":
         specifier: ^12.0.13
-        version: 12.0.13(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(prettier@3.3.3)(ts-loader@9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5))))(webpack-node-externals@3.0.0)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5)))
+        version: 12.0.13(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(prettier@3.3.3)(ts-loader@9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15))))(webpack-node-externals@3.0.0)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15)))
       "@nestjs/schematics":
         specifier: ^12.0.13
         version: 12.0.13(chokidar@5.0.0)(prettier@3.3.3)(typescript@5.5.4)
@@ -599,7 +601,7 @@ importers:
         version: 5.2.1(@types/eslint@8.56.10)(eslint-config-prettier@9.1.0(eslint@9.9.1(jiti@1.21.0)))(eslint@9.9.1(jiti@1.21.0))(prettier@3.3.3)
       jest:
         specifier: ^29.7.0
-        version: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+        version: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       kysely-codegen:
         specifier: ^0.20.0
         version: 0.20.0(kysely@0.28.20)(pg@8.12.0)(typescript@5.5.4)
@@ -608,7 +610,7 @@ importers:
         version: 3.3.3
       react-email:
         specifier: ^3.0.1
-        version: 3.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 3.0.1(@types/node@22.5.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       source-map-support:
         specifier: ^0.5.21
         version: 0.5.21
@@ -617,13 +619,13 @@ importers:
         version: 7.0.0
       ts-jest:
         specifier: ^29.2.5
-        version: 29.2.5(@babel/core@7.24.3)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.24.3))(jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)))(typescript@5.5.4)
+        version: 29.2.5(@babel/core@7.24.3)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.24.3))(jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)))(typescript@5.5.4)
       ts-loader:
         specifier: ^9.5.1
-        version: 9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5)))
+        version: 9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15)))
       ts-node:
         specifier: ^10.9.2
-        version: 10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)
+        version: 10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)
       tsconfig-paths:
         specifier: ^4.2.0
         version: 4.2.0
@@ -2264,6 +2266,12 @@ packages:
         integrity: sha512-E7Vgw78I93we4ZWdYCb4DGAwRROGkMIXk7/y87UmANR+J6qsWusmC3gLt0H+O0KOt5e6O38U8oJamgbudrES/w==,
       }
 
+  "@emnapi/runtime@1.11.3":
+    resolution:
+      {
+        integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==,
+      }
+
   "@emnapi/runtime@1.2.0":
     resolution:
       {
@@ -3204,6 +3212,233 @@ packages:
       }
     engines: { node: ">=18.18" }
 
+  "@img/colour@1.1.0":
+    resolution:
+      {
+        integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==,
+      }
+    engines: { node: ">=18" }
+
+  "@img/sharp-darwin-arm64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-KYADSb7k/uEBsH4qROTt7d3Kyw/6EhJ7U3cfAnS3lNLahelMWpLkCNkkYQEcC0fvo2B5v4zbRS+iNvcARKS57A==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [arm64]
+    os: [darwin]
+
+  "@img/sharp-darwin-x64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-JmPryNzWaIMVgJp0wtGH9Cnzg2y9iZBCh0ZpydpjX81GrrJ6TV5fdZ2iqY/41dzXZNi7zUfNCrOEO/gyxb9WzA==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [x64]
+    os: [darwin]
+
+  "@img/sharp-freebsd-wasm32@0.35.6":
+    resolution:
+      {
+        integrity: sha512-LJKJXPzEEodPm/sxojGM3Hyw+ZRLEyiGWb7kbFSKp45Myu5z6Nz8AtXvPxRPYLqrovf57fVx2vMJjp8QpyK1kw==,
+      }
+    engines: { node: ">=20.9.0" }
+    os: [freebsd]
+
+  "@img/sharp-libvips-darwin-arm64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-MJiGpG6czDeMzK6UdnrrCLYJEouGtLtsqiZZK8MOk0i+GPuKQ+lcpt7Hdi28h5Q0PLGpgTSm1AdWtAxSn6CD+A==,
+      }
+    cpu: [arm64]
+    os: [darwin]
+
+  "@img/sharp-libvips-darwin-x64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-jFJxbGYWkY2heVwjNBMGq0C3p/iXO185mnTXXHmMsSU++/gUJRKRaeyEkNXAMq4/G5S+0wgI9cgJi6uPI+N1xw==,
+      }
+    cpu: [x64]
+    os: [darwin]
+
+  "@img/sharp-libvips-linux-arm64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-uobFASVW42cKPBb+Vzk/ISzq9POzJ2BurZFvZqamTctzBxcAHc8mOBg3m+kxywHoDaOFziZeTg6uCcMv3s3vkA==,
+      }
+    cpu: [arm64]
+    os: [linux]
+
+  "@img/sharp-libvips-linux-arm@1.3.5":
+    resolution:
+      {
+        integrity: sha512-rxz62CIW3nu8nVQtjNzLsxU3I590vF3KyD5WIlGAxkFRAF8SRgCxuwJDxMUDFoRXDohHFuBO9l3KNOBY4FfPzQ==,
+      }
+    cpu: [arm]
+    os: [linux]
+
+  "@img/sharp-libvips-linux-ppc64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-GGNQrxW1GlzSrAYU1s0e6Uf8w24xefGnqxdeC5nebMq/3vG5zhn1nejvUOEmCP97K2W8OnE3jkz+mJiYZonR9g==,
+      }
+    cpu: [ppc64]
+    os: [linux]
+
+  "@img/sharp-libvips-linux-riscv64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-GPkVkpYZ0SUIntq4rVW5rdw9MDYCMHnRk4rk7jUb9kyBHaK4hZIyzaco5c4scbcOrihrx00ju2moYIVwaQb76g==,
+      }
+    cpu: [riscv64]
+    os: [linux]
+
+  "@img/sharp-libvips-linux-s390x@1.3.5":
+    resolution:
+      {
+        integrity: sha512-euEyiYAiYzQsQaMiD2ozdHIhv6z7zpQAQ/+DF4U+rK+WX5O/HOtoUG4gzE9RDG3SnH14fjmb0doIETOmSXIXnQ==,
+      }
+    cpu: [s390x]
+    os: [linux]
+
+  "@img/sharp-libvips-linux-x64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-3VGDsRGFGVidz6AIeLWYxNlo6yZizVkEr0O3dgex6rsNHtCm6jgIj6bseSfOamn8Nq/Hcw6JZ9TxTT5ASjy+Sg==,
+      }
+    cpu: [x64]
+    os: [linux]
+
+  "@img/sharp-libvips-linuxmusl-arm64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-9HL8D3phclHet2O7tYDc2iCvXWwK53K2Aq8vAhyRP0sGlaaPkNrjPSIHB0Zv70OV/k2XEOfM/R/TOQZf5YqTuA==,
+      }
+    cpu: [arm64]
+    os: [linux]
+
+  "@img/sharp-libvips-linuxmusl-x64@1.3.5":
+    resolution:
+      {
+        integrity: sha512-jqKulDPZucLJvnGhItA8h48eIiV8NbN5pPhYfv2KOYAA7JhuKSLIyrkhXcSoOpeTGpp6M9ALEPWR3WSD1lWTFg==,
+      }
+    cpu: [x64]
+    os: [linux]
+
+  "@img/sharp-linux-arm64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-XcdFuf3VFqBnbe6GzK2HJVrm4qxZFjvVt7MUO3+kIY2vVVt92/6RgnFlyYPr2jIMMYh2L0u3y6Cu51W+vlDeXg==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [arm64]
+    os: [linux]
+
+  "@img/sharp-linux-arm@0.35.6":
+    resolution:
+      {
+        integrity: sha512-Bt+upJ9wz8U77LRFAX+Js8m4YV77rSJzQaproiujWp+iuGixrb5K7fiB45r4z6Ggr2bNKtwOTAAYz/QwfLtGjw==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [arm]
+    os: [linux]
+
+  "@img/sharp-linux-ppc64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-kjOL3DyNNtMZp/yMMNjak5F0LrAB0tdkI23mq5vLBqKBbT/z4+Xm3BIt588j/1OIuj2/zT37B6HuuL65KLDUJQ==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [ppc64]
+    os: [linux]
+
+  "@img/sharp-linux-riscv64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-Py3xmzx9Kdfon125Y8mhUxty+8HT002EZvXpO/5ChlBUssL7/wTsdioqe90ssgcKUacBIY6XPWDCNy3ga3vO7g==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [riscv64]
+    os: [linux]
+
+  "@img/sharp-linux-s390x@0.35.6":
+    resolution:
+      {
+        integrity: sha512-zaUowlVkx7BNhLh4FwTiR3rPK24BzgdS31V2FBdYZPVPqCjevlWj+UyoEvAjUEsaVAIBBWvJ3ykExLgMAIz/rQ==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [s390x]
+    os: [linux]
+
+  "@img/sharp-linux-x64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-z3/TzV7HWy04uyYKJwZPoUIbiKeFhDZCfDbnSs8QidcXNT+EIWm5TqveYCRqcpN3prdZsG4rp58ImdPZXmeKQQ==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [x64]
+    os: [linux]
+
+  "@img/sharp-linuxmusl-arm64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-1Zm1Fls7MArY5PYUDb9NXjm12oKCmhMoT0gd2u+gIzzXURtEe00Z7iBOYmgHmeSOk2vnQt1mQ73wvnRoWLT5Ag==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [arm64]
+    os: [linux]
+
+  "@img/sharp-linuxmusl-x64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-PW4giS1EckJ9xRssMaqByoapbipIlHqeisneFxzyMfe6DzWm7l0n7P/6pYXisNKVG0YCLpGi2O7SHlap0qn7Fg==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [x64]
+    os: [linux]
+
+  "@img/sharp-wasm32@0.35.6":
+    resolution:
+      {
+        integrity: sha512-rHnklXQRJbyqcbSXK6mKSep9M9XM70xtiYQfwmlgzlWDgXutzvDXRL8Si2lYleuypW1VENqZoupsiKJEaS0kjg==,
+      }
+    engines: { node: ">=20.9.0" }
+
+  "@img/sharp-webcontainers-wasm32@0.35.6":
+    resolution:
+      {
+        integrity: sha512-N7Bw58M1wpNGLdW7i0PQ79Mrp9btFePJEee68kD1ucxBcMbEwbQHGrzClqDZ1S7eNDK5LuSqs661VwW9LilAlA==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [wasm32]
+
+  "@img/sharp-win32-arm64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-KpzGhqW+gri4DQI2qWNSWFluXyX6Ads+9I+zAvfTzBJGPV77M8fx7pNSrt/U9LiYpgQwLFxINl0QpKckYD5h3A==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [arm64]
+    os: [win32]
+
+  "@img/sharp-win32-ia32@0.35.6":
+    resolution:
+      {
+        integrity: sha512-c/6yly6sQDY0C4f95WJ798K6pkzVETMrxCoWeaZAS7G/GKdQAgJXZZ410KhTle0xsmVYn1APJgiuSERRIgX4FQ==,
+      }
+    engines: { node: ^20.9.0 }
+    cpu: [ia32]
+    os: [win32]
+
+  "@img/sharp-win32-x64@0.35.6":
+    resolution:
+      {
+        integrity: sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ==,
+      }
+    engines: { node: ">=20.9.0" }
+    cpu: [x64]
+    os: [win32]
+
   "@inquirer/ansi@2.1.0":
     resolution:
       {
@@ -4050,88 +4285,79 @@ packages:
       "@nestjs/platform-socket.io":
         optional: true
 
-  "@next/env@14.2.3":
+  "@next/env@15.5.28":
     resolution:
       {
-        integrity: sha512-W7fd7IbkfmeeY2gXrzJYDx8D2lWKbVoTIj1o1ScPHNzvp30s1AuoEFSdr39bC5sjxJaxTtq3OTCZboNp0lNWHA==,
+        integrity: sha512-xxW5EBI8fMPuVTPBW7LL980IRbuDXlbkUAwp9DDhtb4Lnich3nJ13uYpvrX4VE74hWPf6AvHHAMmGCidcHjbfg==,
       }
 
-  "@next/swc-darwin-arm64@14.2.3":
+  "@next/swc-darwin-arm64@15.5.28":
     resolution:
       {
-        integrity: sha512-3pEYo/RaGqPP0YzwnlmPN2puaF2WMLM3apt5jLW2fFdXD9+pqcoTzRk+iZsf8ta7+quAe4Q6Ms0nR0SFGFdS1A==,
+        integrity: sha512-dPoQYXcfSIqx5o+TOXVXO7kONK5qbtNRDeiTfII0bT3puGIT6VF5e0QwmxNZfEZ5Zety5f3m9P/p4xqwfiLlPg==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [darwin]
 
-  "@next/swc-darwin-x64@14.2.3":
+  "@next/swc-darwin-x64@15.5.28":
     resolution:
       {
-        integrity: sha512-6adp7waE6P1TYFSXpY366xwsOnEXM+y1kgRpjSRVI2CBDOcbRjsJ67Z6EgKIqWIue52d2q/Mx8g9MszARj8IEA==,
+        integrity: sha512-RgCJ7buBivTH+6sddqaVm+/v8kwMHlFkobvdt3DfETutws5HrxnToMIWSN9X3MZ3aAi7BbKrGZZWUDQLEycXqw==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
     os: [darwin]
 
-  "@next/swc-linux-arm64-gnu@14.2.3":
+  "@next/swc-linux-arm64-gnu@15.5.28":
     resolution:
       {
-        integrity: sha512-cuzCE/1G0ZSnTAHJPUT1rPgQx1w5tzSX7POXSLaS7w2nIUJUD+e25QoXD/hMfxbsT9rslEXugWypJMILBj/QsA==,
+        integrity: sha512-OHXQe13olE59aKe++zHavGcJPh5SLHXi6Anret3BBeq1+qhSuOJDNAli/EDDfxs6UTqA4Qddo4uyYry2slyjiQ==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [linux]
 
-  "@next/swc-linux-arm64-musl@14.2.3":
+  "@next/swc-linux-arm64-musl@15.5.28":
     resolution:
       {
-        integrity: sha512-0D4/oMM2Y9Ta3nGuCcQN8jjJjmDPYpHX9OJzqk42NZGJocU2MqhBq5tWkJrUQOQY9N+In9xOdymzapM09GeiZw==,
+        integrity: sha512-nTB7bB6vfn4ezCJNYP43ukt2o8L3+WxKF/sTcTxepdXsJh3SM9RhlU7wrZYbH7L4HO5M87dqDTwm8587vAkCiw==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [linux]
 
-  "@next/swc-linux-x64-gnu@14.2.3":
+  "@next/swc-linux-x64-gnu@15.5.28":
     resolution:
       {
-        integrity: sha512-ENPiNnBNDInBLyUU5ii8PMQh+4XLr4pG51tOp6aJ9xqFQ2iRI6IH0Ds2yJkAzNV1CfyagcyzPfROMViS2wOZ9w==,
+        integrity: sha512-WXCfVI32rW3xCusoUX1RpZKtyChWU2Zwe27JUDmM3KrXwcDNc9vV4zEq0GKFAURnuQ/Ouo/XqPvB0yh445XZCg==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
     os: [linux]
 
-  "@next/swc-linux-x64-musl@14.2.3":
+  "@next/swc-linux-x64-musl@15.5.28":
     resolution:
       {
-        integrity: sha512-BTAbq0LnCbF5MtoM7I/9UeUu/8ZBY0i8SFjUMCbPDOLv+un67e2JgyN4pmgfXBwy/I+RHu8q+k+MCkDN6P9ViQ==,
+        integrity: sha512-Miq+NDb/HWsXuxseYxMM6fuEOQXgTziarkKIRpVKCn8W69cEfhQaQr+90pO+u4q2CbJR2wzXmUuCFyZaJs/Nng==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
     os: [linux]
 
-  "@next/swc-win32-arm64-msvc@14.2.3":
+  "@next/swc-win32-arm64-msvc@15.5.28":
     resolution:
       {
-        integrity: sha512-AEHIw/dhAMLNFJFJIJIyOFDzrzI5bAjI9J26gbO5xhAKHYTZ9Or04BesFPXiAYXDNdrwTP2dQceYA4dL1geu8A==,
+        integrity: sha512-5LR79lemgDlgxvG7MQJ+zHCkVcrUoQuO7CiIvq3I58vNW4goSOE2b+19Z6FujRWMouvni4gvudYFuFuNxolGWA==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [win32]
 
-  "@next/swc-win32-ia32-msvc@14.2.3":
+  "@next/swc-win32-x64-msvc@15.5.28":
     resolution:
       {
-        integrity: sha512-vga40n1q6aYb0CLrM+eEmisfKCR45ixQYXuBXxOOmmoV8sYST9k7E3US32FsY+CkkF7NtzdcebiFT4CHuMSyZw==,
-      }
-    engines: { node: ">= 10" }
-    cpu: [ia32]
-    os: [win32]
-
-  "@next/swc-win32-x64-msvc@14.2.3":
-    resolution:
-      {
-        integrity: sha512-Q1/zm43RWynxrO7lW4ehciQVj+5ePBhOK+/K2P7pLFX3JaJ/IZVC69SHidrmZSOkqz7ECIOhhy7XhAFG4JYyHA==,
+        integrity: sha512-GNipvXUYROSTf4PXEyH95FrWImIB5zdaK6uEOg0RP1/X2drnvoMwiBkJ0VWdzX7w3iiBm3y5g2TxkKDGVTOQcg==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
@@ -4386,6 +4612,7 @@ packages:
       {
         integrity: sha512-dMJyL9aU25ieatdPtVjCyQ/WHZYHwNc+Hy/XpF8Cc18gu21cUynVEeYQzFSeigDRMeBQ3PGAyjVDPIob7YlGwA==,
       }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4395,6 +4622,7 @@ packages:
         integrity: sha512-ioHdsk+BpGS/PqjU6JS7tUrVy9yvbUx92Z+Cem2+MbYp55oEwQ9VHf7u4f5NoM0gdhfKSehBwRdYlHt/frEMcg==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4404,6 +4632,7 @@ packages:
         integrity: sha512-WbuAEpTnB262i9C3SGPmmErgZ4iU5KIpqLUjr7uBJijqldLqZc5x39e8wPWaRdF7NLcShmrc/+G7GJgI1bdC5w==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4413,6 +4642,7 @@ packages:
         integrity: sha512-zj3oMQiiUCZbddSNt3k0zNfIBFK0ZNDIzzDyBaJKy6ZASTtWfB+1WFX0cpTX8q0gUiYK+A94rk5Qp68L6YXjXQ==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4422,6 +4652,7 @@ packages:
         integrity: sha512-Rsl7iSdDaeHZO938xb+0wR5ud0Z3MVfdtPbNKJNojZi2hApwLAQXmDrnn/AcPDM5Lpl331ZljJS8vHTWxxkvKw==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4431,6 +4662,7 @@ packages:
         integrity: sha512-/DNmfTREaT59UFdkHoIK3BewJ214LfRxmduiil3m7POj+gougkItANu1+BMmgbUATxjf7jH1WoBxo9x/rhFEFw==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4440,6 +4672,7 @@ packages:
         integrity: sha512-NgoaJJd9tTtsrveL86Ocr/AYLkGyN3prdXKd/zm5fQpfDhy/NXezyT3iF6VlwAOEUIu64ErHpAJd+P6ygR+vjg==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4448,6 +4681,7 @@ packages:
       {
         integrity: sha512-fSBEqYyVPAyyACBBHcs3wEYzNknpHMuwcSAAKE8fOoDfGqURr/vSxKPdh4tOa9z7G4hlcEfgGrCYEa2iPT22cw==,
       }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4457,6 +4691,7 @@ packages:
         integrity: sha512-skw5FUgyamIMK+LN+fZQ5WIKQYf0dPiRAvsUAUR2eYoZp9oRsfkIpFHr0GWPkKAYjFEj+uJjaxQ/0VzQH7svVg==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4466,6 +4701,7 @@ packages:
         integrity: sha512-jZM7IVuZOXa0G110ES8OkxajPTypIKlzlO1K1RIe1auk76ukQRiCg1IRV4HZlWk1GGUbec5hNxsvZa2kU8cb9w==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4475,6 +4711,7 @@ packages:
         integrity: sha512-3AA4Yjgl3zEid/KVx6uf6TuLJHVZvUc2cG9Wm9ZpWeAX4ODA+8g9HyuC0tfnjbRsVMhMcCGiECuWWXINi+60vA==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4484,6 +4721,7 @@ packages:
         integrity: sha512-06uiuSKJBWQJfhCKv4MPupELei4Lepyz9Sth7Yq7Fq29CAeB1ejLgKkGqn1I+FZ72hQxPLdYF4iq4yloKv3JCg==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4493,6 +4731,7 @@ packages:
         integrity: sha512-pJ8glJjDNaJ53qoM95pvX9SK05yh0bNQY/oyBKmxlBDdUII6ixuMc3SCwYXPMl+tgkQUyDgwEBpSTrLAnjL3hA==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4502,6 +4741,7 @@ packages:
         integrity: sha512-tva3wvAWSR10lMJa9fVA09yRn7pbEki0ZZpHE6GD1jKbFhmzt38VgLO9B797/prqoDZdAr4rVK7LJFcdPx3GwA==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4511,6 +4751,7 @@ packages:
         integrity: sha512-wsuvj1XAb6O63aizCLNEeqVgKR3oFjAwt9vjfg2y2oh4G1dZeo8zonZM2x1fmkEkBZhzwSHraNi70jSXhA3A9w==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4520,6 +4761,7 @@ packages:
         integrity: sha512-7O/CT4b16YlSGrj18htTPx3Vbhu2suCGv/cSe5c+fuSrIM/nMiBSZ3Js16Vj0XJbAmmmlVmYFZw9L20wXJ+LjQ==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4539,6 +4781,7 @@ packages:
         integrity: sha512-jPyEhG3gsLX+Eb9U+A30fh0gK6hXJwF4ghJ+ZtFQtlKAKqHX+eCpWlqB3Xschd/ARJLod8WAswg0FB+JD9d0/A==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4548,6 +4791,7 @@ packages:
         integrity: sha512-+fYWLb4tPU1A/+GE5J1+SEMA7/wR3V30lQ+OR9t2kAJqNrARDbMx0bLnYnR1QL5TiFRz0pCF05SQUobk6gHEDQ==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4557,6 +4801,7 @@ packages:
         integrity: sha512-qysVUEY+M3SKUvu35XDpzn7yokhqFOT3tPU6Mj/pgc62TL5tQFj6msEbBtwoKs2qO3WZvai0DIHdLhaOxBQSow==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -4566,6 +4811,7 @@ packages:
         integrity: sha512-wNAnxeEAiFs6N+SxS0y6wTJWfewEzUETuyS2aZmT00xk50VijwyFRuhm4sYSjusMyshevomFwz5jNISCxRsGWw==,
       }
     engines: { node: ">=18.0.0" }
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
 
@@ -5307,6 +5553,12 @@ packages:
     resolution:
       {
         integrity: sha512-e2BR4lsJkkRlKZ/qCHPw9ZaSxc0MVUd7gtbtaB7aMvHeJVYe8sOB8DBZkP2DtISHGSku9sCK6T6cnY0CtXrOCQ==,
+      }
+
+  "@swc/helpers@0.5.15":
+    resolution:
+      {
+        integrity: sha512-JQ5TuMi45Owi4/BIMAJBoSQoOJu12oOk/gADqlcUL9JEdHB8vyjUSsxqeNXnmXHjYKMi2WcYtezGEEhqUI/E2g==,
       }
 
   "@swc/helpers@0.5.5":
@@ -6952,13 +7204,6 @@ packages:
         integrity: sha512-xrWKDj1ZwnGKmrlmFqF6Vmub3WqDFfdBcIRLCooIs5+jeVzbHK7/1usgYSFg2pZiwK6h6eMivTb9WvcKkNW/+w==,
       }
 
-  busboy@1.6.0:
-    resolution:
-      {
-        integrity: sha512-8SFQbg/0hQ9xy3UNTB0YEnsNBbWfhf7RtnzpL7TkBiTBRfrQ9Fxcnz7VJsleJpyp6rVLvXiuORqjlHi5q+PYuA==,
-      }
-    engines: { node: ">=10.16.0" }
-
   bytes@3.1.2:
     resolution:
       {
@@ -7007,12 +7252,6 @@ packages:
         integrity: sha512-Gmy6FhYlCY7uOElZUSbxo2UCDH8owEk996gkbrpsgGtrJLM3J7jGxl9Ic7Qwwj4ivOE5AWZWRMecDdF7hqGjFA==,
       }
     engines: { node: ">=10" }
-
-  caniuse-lite@1.0.30001600:
-    resolution:
-      {
-        integrity: sha512-+2S9/2JFhYmYaDpZvo0lKkfvuKIglrx68MwOBqMGHhQsNkLjB5xtc/TGoEPs+MxjSyN/72qer2g97nzR641mOQ==,
-      }
 
   caniuse-lite@1.0.30001826:
     resolution:
@@ -7446,6 +7685,7 @@ packages:
         integrity: sha512-p0SaNjrHOnQeR8/VnfGbmg9te2kfyYSQ7Sc/j/6DtPL3JQvKxmjO9TSjNFpujqV3vEYYBvNNvXSxzyksBWAx1Q==,
       }
     engines: { node: ">=12.0.0" }
+    deprecated: v4 is no longer maintained, upgrade to v5
 
   cross-env@7.0.3:
     resolution:
@@ -7455,10 +7695,10 @@ packages:
     engines: { node: ">=10.14", npm: ">=6", yarn: ">=1" }
     hasBin: true
 
-  cross-spawn@7.0.5:
+  cross-spawn@7.1.0:
     resolution:
       {
-        integrity: sha512-ZVJrKKYunU38/76t0RMOulHOnUcbU9GbpWKAOZ0mhjr7CX6FVrH+4FrAapSOekrgFQ3f/8gwMEuIft0aKq6Hug==,
+        integrity: sha512-/PHUIV1x/hZLpJN8KmyV2aYkT8pll4RjQ59TmhwkL/9B4HdOtlBQ2pos6iB2cfVRzpGHk3HXlRa8sdVYrPjIYw==,
       }
     engines: { node: ">= 8" }
 
@@ -7913,6 +8153,13 @@ packages:
     resolution:
       {
         integrity: sha512-bwy0MGW55bG41VqxxypOsdSdGqLwXPI/focwgTYCFMbdUiBAxLg9CFzG08sz2aqzknwiX7Hkl0bQENjg8iLByw==,
+      }
+    engines: { node: ">=8" }
+
+  detect-libc@2.1.2:
+    resolution:
+      {
+        integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==,
       }
     engines: { node: ">=8" }
 
@@ -8418,6 +8665,7 @@ packages:
         integrity: sha512-dHvhrbfr4xFQ9/dq+jcVneZMyRYLjggWjk6RVsIiHsP8Rz6yZ8LvZ//iU4TrZF+SXWG+JkNF2OyiZRvzgRDqMg==,
       }
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     peerDependencies:
       jiti: "*"
@@ -10529,23 +10777,26 @@ packages:
       "@nestjs/core": ^11.0.0 || ^12.0.0
       kysely: ">=0.28 <1"
 
-  next@14.2.3:
+  next@15.5.28:
     resolution:
       {
-        integrity: sha512-dowFkFTR8v79NPJO4QsBUtxv0g9BrS/phluVpMAt2ku7H+cbcBJlopXjkWlwxrk/xGqMemr7JkGPGemPrLLX7A==,
+        integrity: sha512-JjhLBBY1PNnuwPtcZ7t8yxVeJVYvD2Jyp633J+gRCNbzSt7N0E+xqCf6uQiff3+3qmUkwcF/ksfSsK1xsZ76Tw==,
       }
-    engines: { node: ">=18.17.0" }
+    engines: { node: ^18.18.0 || ^19.8.0 || >= 20.0.0 }
     hasBin: true
     peerDependencies:
       "@opentelemetry/api": ^1.1.0
-      "@playwright/test": ^1.41.2
-      react: ^18.2.0
-      react-dom: ^18.2.0
+      "@playwright/test": ^1.51.1
+      babel-plugin-react-compiler: "*"
+      react: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
+      react-dom: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
       sass: ^1.3.0
     peerDependenciesMeta:
       "@opentelemetry/api":
         optional: true
       "@playwright/test":
+        optional: true
+      babel-plugin-react-compiler:
         optional: true
       sass:
         optional: true
@@ -10555,6 +10806,7 @@ packages:
       {
         integrity: sha512-AGK2yQKIjRuqnc6VkX2Xj5d+QW8xZ87pa1UK6yA6ouUyuxfHuMP6umE5QK7UmTeOAymo+Zx1Fxiuw9rVx8taHQ==,
       }
+    deprecated: This package is no longer needed on supported Node.js versions. Node.js 16+ includes AbortController and AbortSignal as built-in globals. All Node.js versions requiring this polyfill are end-of-life. Use the built-in globals instead.
 
   node-addon-api@5.1.0:
     resolution:
@@ -12114,6 +12366,14 @@ packages:
     engines: { node: ">=10" }
     hasBin: true
 
+  semver@7.8.6:
+    resolution:
+      {
+        integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==,
+      }
+    engines: { node: ">=10" }
+    hasBin: true
+
   serialize-javascript@6.0.2:
     resolution:
       {
@@ -12151,6 +12411,18 @@ packages:
         integrity: sha512-y0m1JoUZSlPAjXVtPPW70aZWfIL/dSP7AFkRnniLCrK/8MDKog3TySTBmckD+RObVxH0v4Tox67+F14PdED2oQ==,
       }
 
+  sharp@0.35.6:
+    resolution:
+      {
+        integrity: sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==,
+      }
+    engines: { node: ">=20.9.0" }
+    peerDependencies:
+      "@types/node": "*"
+    peerDependenciesMeta:
+      "@types/node":
+        optional: true
+
   shebang-command@2.0.0:
     resolution:
       {
@@ -12165,11 +12437,12 @@ packages:
       }
     engines: { node: ">=8" }
 
-  shell-quote@1.8.1:
+  shell-quote@1.11.0:
     resolution:
       {
-        integrity: sha512-6j1W9l1iAs/4xYBI1SYOVZyFcCis9b4KCLQ8fgAGG07QvzaRLVVRQvAy85yNmmZSjYjg4MWh4gNvlPujU/5LpA==,
+        integrity: sha512-JdxDPD0DBTyu08pq0kPC0xSNet/qsU07qT6IsX1AS8oO2ICNRY4ldNa8OAI6PuwAH8tG3lxEhbqmyp4Dw4036g==,
       }
+    engines: { node: ">= 0.4" }
 
   side-channel@1.0.6:
     resolution:
@@ -12336,13 +12609,6 @@ packages:
       }
     engines: { node: ">=18" }
 
-  streamsearch@1.1.0:
-    resolution:
-      {
-        integrity: sha512-Mcc5wHehp9aXz1ax6bZUyY5afg9u2rv5cqQI3mRrYkGC8rW2hM02jWuwjtL++LS5qinSyhj2QfLyNsuc+VsExg==,
-      }
-    engines: { node: ">=10.0.0" }
-
   string-length@4.0.2:
     resolution:
       {
@@ -12447,16 +12713,16 @@ packages:
       }
     engines: { node: ">=18" }
 
-  styled-jsx@5.1.1:
+  styled-jsx@5.1.6:
     resolution:
       {
-        integrity: sha512-pW7uC1l4mBZ8ugbiZrcIsiIvVx1UmTfw7UkC3Um2tmfUq9Bhk8IiyEIPl6F8agHgjzku6j0xQEZbfA5uSgSaCw==,
+        integrity: sha512-qSVyDTeMotdvQYoHWLNGwRFJHC+i+ZvdBRYosOFgC+Wg1vx4frN2/RG/NA7SYqqvKNLf39P2LSRA2pu6n0XYZA==,
       }
     engines: { node: ">= 12.0.0" }
     peerDependencies:
       "@babel/core": "*"
       babel-plugin-macros: "*"
-      react: ">= 16.8.0 || 17.x.x || ^18.0.0-0"
+      react: ">= 16.8.0 || 17.x.x || ^18.0.0-0 || ^19.0.0-0"
     peerDependenciesMeta:
       "@babel/core":
         optional: true
@@ -12484,6 +12750,7 @@ packages:
         integrity: sha512-xuW7dzkUpcJq7QnhOsnNUgtYp3xRwpt2F7abdRYIpCsAt0hhUqia0EdxyXZQQpNmGtsCzYHryaKSV3q3GJnq7w==,
       }
     engines: { node: ">=14.18.0" }
+    deprecated: Please upgrade to superagent v10.2.2+, see release notes at https://github.com/forwardemail/superagent/releases/tag/v10.2.2 - maintenance is supported by Forward Email @ https://forwardemail.net
 
   supertest@7.0.0:
     resolution:
@@ -12491,6 +12758,7 @@ packages:
         integrity: sha512-qlsr7fIC0lSddmA3tzojvzubYxvlGtzumcdHgPwbFWMISQwL22MhM2Y3LNt+6w9Yyx7559VW5ab70dgphm8qQA==,
       }
     engines: { node: ">=14.18.0" }
+    deprecated: Please upgrade to supertest v7.1.3+, see release notes at https://github.com/forwardemail/supertest/releases/tag/v7.1.3 - maintenance is supported by Forward Email @ https://forwardemail.net
 
   supports-color@5.5.0:
     resolution:
@@ -13077,6 +13345,7 @@ packages:
       {
         integrity: sha512-8XkAphELsDnEGrDxUOHB3RGvXz6TeuYSGEZBOjtTtPm2lwhGBjLgOzLHB63IUWfBpNucQjND6d3AOudO+H3RWQ==,
       }
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@9.0.1:
@@ -13084,6 +13353,7 @@ packages:
       {
         integrity: sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==,
       }
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   v8-compile-cache-lib@3.0.1:
@@ -13270,6 +13540,7 @@ packages:
         integrity: sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==,
       }
     engines: { node: ">=18" }
+    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
   whatwg-mimetype@3.0.0:
     resolution:
@@ -15144,6 +15415,11 @@ snapshots:
       "@emnapi/wasi-threads": 1.0.1
       tslib: 2.6.3
 
+  "@emnapi/runtime@1.11.3":
+    dependencies:
+      tslib: 2.9.1
+    optional: true
+
   "@emnapi/runtime@1.2.0":
     dependencies:
       tslib: 2.6.3
@@ -15594,6 +15870,113 @@ snapshots:
 
   "@humanwhocodes/retry@0.3.0": {}
 
+  "@img/colour@1.1.0":
+    optional: true
+
+  "@img/sharp-darwin-arm64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-darwin-arm64": 1.3.5
+    optional: true
+
+  "@img/sharp-darwin-x64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-darwin-x64": 1.3.5
+    optional: true
+
+  "@img/sharp-freebsd-wasm32@0.35.6":
+    dependencies:
+      "@img/sharp-wasm32": 0.35.6
+    optional: true
+
+  "@img/sharp-libvips-darwin-arm64@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-darwin-x64@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linux-arm64@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linux-arm@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linux-ppc64@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linux-riscv64@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linux-s390x@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linux-x64@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linuxmusl-arm64@1.3.5":
+    optional: true
+
+  "@img/sharp-libvips-linuxmusl-x64@1.3.5":
+    optional: true
+
+  "@img/sharp-linux-arm64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linux-arm64": 1.3.5
+    optional: true
+
+  "@img/sharp-linux-arm@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linux-arm": 1.3.5
+    optional: true
+
+  "@img/sharp-linux-ppc64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linux-ppc64": 1.3.5
+    optional: true
+
+  "@img/sharp-linux-riscv64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linux-riscv64": 1.3.5
+    optional: true
+
+  "@img/sharp-linux-s390x@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linux-s390x": 1.3.5
+    optional: true
+
+  "@img/sharp-linux-x64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linux-x64": 1.3.5
+    optional: true
+
+  "@img/sharp-linuxmusl-arm64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linuxmusl-arm64": 1.3.5
+    optional: true
+
+  "@img/sharp-linuxmusl-x64@0.35.6":
+    optionalDependencies:
+      "@img/sharp-libvips-linuxmusl-x64": 1.3.5
+    optional: true
+
+  "@img/sharp-wasm32@0.35.6":
+    dependencies:
+      "@emnapi/runtime": 1.11.3
+    optional: true
+
+  "@img/sharp-webcontainers-wasm32@0.35.6":
+    dependencies:
+      "@img/sharp-wasm32": 0.35.6
+    optional: true
+
+  "@img/sharp-win32-arm64@0.35.6":
+    optional: true
+
+  "@img/sharp-win32-ia32@0.35.6":
+    optional: true
+
+  "@img/sharp-win32-x64@0.35.6":
+    optional: true
+
   "@inquirer/ansi@2.1.0": {}
 
   "@inquirer/checkbox@5.3.0(@types/node@22.5.2)":
@@ -15764,7 +16147,7 @@ snapshots:
       jest-util: 29.7.0
       slash: 3.0.0
 
-  "@jest/core@29.7.0(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))":
+  "@jest/core@29.7.0(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))":
     dependencies:
       "@jest/console": 29.7.0
       "@jest/reporters": 29.7.0
@@ -15778,7 +16161,7 @@ snapshots:
       exit: 0.1.2
       graceful-fs: 4.2.11
       jest-changed-files: 29.7.0
-      jest-config: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      jest-config: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       jest-haste-map: 29.7.0
       jest-message-util: 29.7.0
       jest-regex-util: 29.6.3
@@ -16080,7 +16463,7 @@ snapshots:
       bullmq: 5.12.12
       tslib: 2.8.1
 
-  "@nestjs/cli@12.0.13(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(prettier@3.3.3)(ts-loader@9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5))))(webpack-node-externals@3.0.0)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5)))":
+  "@nestjs/cli@12.0.13(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(prettier@3.3.3)(ts-loader@9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15))))(webpack-node-externals@3.0.0)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15)))":
     dependencies:
       "@angular-devkit/core": 22.2.6(chokidar@5.0.0)
       "@angular-devkit/schematics": 22.2.6(chokidar@5.0.0)
@@ -16098,9 +16481,9 @@ snapshots:
       tsconfig-paths: 4.2.0
       typescript: 6.0.3
     optionalDependencies:
-      "@swc/core": 1.5.25(@swc/helpers@0.5.5)
-      ts-loader: 9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5)))
-      webpack: 5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      "@swc/core": 1.5.25(@swc/helpers@0.5.15)
+      ts-loader: 9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15)))
+      webpack: 5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15))
       webpack-node-externals: 3.0.0
     transitivePeerDependencies:
       - "@types/node"
@@ -16250,33 +16633,30 @@ snapshots:
     optionalDependencies:
       "@nestjs/platform-socket.io": 12.5.0(@nestjs/common@12.5.0(class-transformer@0.5.1)(class-validator@0.14.1)(reflect-metadata@0.2.2)(rxjs@7.8.1))(@nestjs/websockets@12.5.0)(rxjs@7.8.1)
 
-  "@next/env@14.2.3": {}
+  "@next/env@15.5.28": {}
 
-  "@next/swc-darwin-arm64@14.2.3":
+  "@next/swc-darwin-arm64@15.5.28":
     optional: true
 
-  "@next/swc-darwin-x64@14.2.3":
+  "@next/swc-darwin-x64@15.5.28":
     optional: true
 
-  "@next/swc-linux-arm64-gnu@14.2.3":
+  "@next/swc-linux-arm64-gnu@15.5.28":
     optional: true
 
-  "@next/swc-linux-arm64-musl@14.2.3":
+  "@next/swc-linux-arm64-musl@15.5.28":
     optional: true
 
-  "@next/swc-linux-x64-gnu@14.2.3":
+  "@next/swc-linux-x64-gnu@15.5.28":
     optional: true
 
-  "@next/swc-linux-x64-musl@14.2.3":
+  "@next/swc-linux-x64-musl@15.5.28":
     optional: true
 
-  "@next/swc-win32-arm64-msvc@14.2.3":
+  "@next/swc-win32-arm64-msvc@15.5.28":
     optional: true
 
-  "@next/swc-win32-ia32-msvc@14.2.3":
-    optional: true
-
-  "@next/swc-win32-x64-msvc@14.2.3":
+  "@next/swc-win32-x64-msvc@15.5.28":
     optional: true
 
   "@nodelib/fs.scandir@2.1.5":
@@ -16291,15 +16671,15 @@ snapshots:
       "@nodelib/fs.scandir": 2.1.5
       fastq: 1.17.1
 
-  "@nrwl/devkit@19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))":
+  "@nrwl/devkit@19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))":
     dependencies:
-      "@nx/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))
+      "@nx/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))
     transitivePeerDependencies:
       - nx
 
-  "@nrwl/js@19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))(typescript@6.0.3)":
+  "@nrwl/js@19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))(typescript@6.0.3)":
     dependencies:
-      "@nx/js": 19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))(typescript@6.0.3)
+      "@nx/js": 19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))(typescript@6.0.3)
     transitivePeerDependencies:
       - "@babel/traverse"
       - "@swc-node/register"
@@ -16312,9 +16692,9 @@ snapshots:
       - typescript
       - verdaccio
 
-  "@nrwl/tao@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))":
+  "@nrwl/tao@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))":
     dependencies:
-      nx: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      nx: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
       tslib: 2.6.3
     transitivePeerDependencies:
       - "@swc-node/register"
@@ -16322,29 +16702,29 @@ snapshots:
       - debug
       - supports-color
 
-  "@nrwl/workspace@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))":
+  "@nrwl/workspace@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))":
     dependencies:
-      "@nx/workspace": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      "@nx/workspace": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
     transitivePeerDependencies:
       - "@swc-node/register"
       - "@swc/core"
       - debug
       - supports-color
 
-  "@nx/devkit@19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))":
+  "@nx/devkit@19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))":
     dependencies:
-      "@nrwl/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))
+      "@nrwl/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))
       ejs: 3.1.9
       enquirer: 2.3.6
       ignore: 5.3.1
       minimatch: 9.0.7
-      nx: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      nx: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
       semver: 7.6.2
       tmp: 0.2.1
       tslib: 2.6.2
       yargs-parser: 21.1.1
 
-  "@nx/js@19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))(typescript@6.0.3)":
+  "@nx/js@19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))(typescript@6.0.3)":
     dependencies:
       "@babel/core": 7.24.6
       "@babel/plugin-proposal-decorators": 7.23.7(@babel/core@7.24.6)
@@ -16353,9 +16733,9 @@ snapshots:
       "@babel/preset-env": 7.23.8(@babel/core@7.24.6)
       "@babel/preset-typescript": 7.23.3(@babel/core@7.24.6)
       "@babel/runtime": 7.23.7
-      "@nrwl/js": 19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))(typescript@6.0.3)
-      "@nx/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))
-      "@nx/workspace": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      "@nrwl/js": 19.6.3(@babel/traverse@7.24.6)(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))(typescript@6.0.3)
+      "@nx/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))
+      "@nx/workspace": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
       babel-plugin-const-enum: 1.2.0(@babel/core@7.24.6)
       babel-plugin-macros: 2.8.0
       babel-plugin-transform-typescript-metadata: 0.3.2(@babel/core@7.24.6)(@babel/traverse@7.24.6)
@@ -16373,7 +16753,7 @@ snapshots:
       ora: 5.3.0
       semver: 7.6.2
       source-map-support: 0.5.19
-      ts-node: 10.9.1(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@6.0.3)
+      ts-node: 10.9.1(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@6.0.3)
       tsconfig-paths: 4.2.0
       tslib: 2.6.2
     transitivePeerDependencies:
@@ -16417,13 +16797,13 @@ snapshots:
   "@nx/nx-win32-x64-msvc@19.6.3":
     optional: true
 
-  "@nx/workspace@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))":
+  "@nx/workspace@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))":
     dependencies:
-      "@nrwl/workspace": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
-      "@nx/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)))
+      "@nrwl/workspace": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
+      "@nx/devkit": 19.6.3(nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)))
       chalk: 4.1.2
       enquirer: 2.3.6
-      nx: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      nx: 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
       tslib: 2.6.2
       yargs-parser: 21.1.1
     transitivePeerDependencies:
@@ -16813,7 +17193,7 @@ snapshots:
 
   "@smithy/is-array-buffer@2.2.0":
     dependencies:
-      tslib: 2.6.3
+      tslib: 2.9.1
 
   "@smithy/is-array-buffer@3.0.0":
     dependencies:
@@ -17079,7 +17459,7 @@ snapshots:
   "@swc/core-win32-x64-msvc@1.5.25":
     optional: true
 
-  "@swc/core@1.5.25(@swc/helpers@0.5.5)":
+  "@swc/core@1.5.25(@swc/helpers@0.5.15)":
     dependencies:
       "@swc/counter": 0.1.3
       "@swc/types": 0.1.7
@@ -17094,10 +17474,14 @@ snapshots:
       "@swc/core-win32-arm64-msvc": 1.5.25
       "@swc/core-win32-ia32-msvc": 1.5.25
       "@swc/core-win32-x64-msvc": 1.5.25
-      "@swc/helpers": 0.5.5
+      "@swc/helpers": 0.5.15
     optional: true
 
   "@swc/counter@0.1.3": {}
+
+  "@swc/helpers@0.5.15":
+    dependencies:
+      tslib: 2.9.1
 
   "@swc/helpers@0.5.5":
     dependencies:
@@ -18220,10 +18604,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  busboy@1.6.0:
-    dependencies:
-      streamsearch: 1.1.0
-
   bytes@3.1.2: {}
 
   call-bind-apply-helpers@1.0.2:
@@ -18246,8 +18626,6 @@ snapshots:
   camelcase@5.3.1: {}
 
   camelcase@6.3.0: {}
-
-  caniuse-lite@1.0.30001600: {}
 
   caniuse-lite@1.0.30001826: {}
 
@@ -18404,7 +18782,7 @@ snapshots:
       date-fns: 2.30.0
       lodash: 4.18.0
       rxjs: 7.8.1
-      shell-quote: 1.8.1
+      shell-quote: 1.11.0
       spawn-command: 0.0.2
       supports-color: 8.1.1
       tree-kill: 1.2.2
@@ -18462,13 +18840,13 @@ snapshots:
     optionalDependencies:
       typescript: 5.5.4
 
-  create-jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)):
+  create-jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)):
     dependencies:
       "@jest/types": 29.6.3
       chalk: 4.1.2
       exit: 0.1.2
       graceful-fs: 4.2.11
-      jest-config: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      jest-config: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       jest-util: 29.7.0
       prompts: 2.4.2
     transitivePeerDependencies:
@@ -18487,9 +18865,9 @@ snapshots:
 
   cross-env@7.0.3:
     dependencies:
-      cross-spawn: 7.0.5
+      cross-spawn: 7.1.0
 
-  cross-spawn@7.0.5:
+  cross-spawn@7.1.0:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -18744,6 +19122,9 @@ snapshots:
   dequal@2.0.3: {}
 
   detect-libc@2.0.3: {}
+
+  detect-libc@2.1.2:
+    optional: true
 
   detect-newline@3.1.0: {}
 
@@ -19088,7 +19469,7 @@ snapshots:
       "@nodelib/fs.walk": 1.2.8
       ajv: 6.12.6
       chalk: 4.1.2
-      cross-spawn: 7.0.5
+      cross-spawn: 7.1.0
       debug: 4.3.4
       escape-string-regexp: 4.0.0
       eslint-scope: 8.0.2
@@ -19145,7 +19526,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.5
+      cross-spawn: 7.1.0
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -19320,7 +19701,7 @@ snapshots:
 
   foreground-child@3.1.1:
     dependencies:
-      cross-spawn: 7.0.5
+      cross-spawn: 7.1.0
       signal-exit: 4.1.0
 
   form-data@4.0.6:
@@ -19764,16 +20145,16 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  jest-cli@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)):
+  jest-cli@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)):
     dependencies:
-      "@jest/core": 29.7.0(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      "@jest/core": 29.7.0(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       "@jest/test-result": 29.7.0
       "@jest/types": 29.6.3
       chalk: 4.1.2
-      create-jest: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      create-jest: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       exit: 0.1.2
       import-local: 3.1.0
-      jest-config: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      jest-config: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       jest-util: 29.7.0
       jest-validate: 29.7.0
       yargs: 17.7.2
@@ -19783,7 +20164,7 @@ snapshots:
       - supports-color
       - ts-node
 
-  jest-config@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)):
+  jest-config@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)):
     dependencies:
       "@babel/core": 7.24.6
       "@jest/test-sequencer": 29.7.0
@@ -19809,7 +20190,7 @@ snapshots:
       strip-json-comments: 3.1.1
     optionalDependencies:
       "@types/node": 22.5.2
-      ts-node: 10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)
+      ts-node: 10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)
     transitivePeerDependencies:
       - babel-plugin-macros
       - supports-color
@@ -20035,12 +20416,12 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)):
+  jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)):
     dependencies:
-      "@jest/core": 29.7.0(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      "@jest/core": 29.7.0(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       "@jest/types": 29.6.3
       import-local: 3.1.0
-      jest-cli: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      jest-cli: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
     transitivePeerDependencies:
       - "@types/node"
       - babel-plugin-macros
@@ -20371,7 +20752,7 @@ snapshots:
 
   make-dir@4.0.0:
     dependencies:
-      semver: 7.6.2
+      semver: 7.6.3
 
   make-error@1.3.6: {}
 
@@ -20534,29 +20915,28 @@ snapshots:
       "@nestjs/core": 12.5.0(@nestjs/common@12.5.0(class-transformer@0.5.1)(class-validator@0.14.1)(reflect-metadata@0.2.2)(rxjs@7.8.1))(@nestjs/websockets@12.5.0)(reflect-metadata@0.2.2)(rxjs@7.8.1)
       kysely: 0.28.20
 
-  next@14.2.3(@babel/core@7.24.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  next@15.5.28(@babel/core@7.24.5)(@types/node@22.5.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
-      "@next/env": 14.2.3
-      "@swc/helpers": 0.5.5
-      busboy: 1.6.0
-      caniuse-lite: 1.0.30001600
-      graceful-fs: 4.2.11
+      "@next/env": 15.5.28
+      "@swc/helpers": 0.5.15
+      caniuse-lite: 1.0.30001826
       postcss: 8.4.31
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
-      styled-jsx: 5.1.1(@babel/core@7.24.5)(react@18.3.1)
+      styled-jsx: 5.1.6(@babel/core@7.24.5)(react@18.3.1)
     optionalDependencies:
-      "@next/swc-darwin-arm64": 14.2.3
-      "@next/swc-darwin-x64": 14.2.3
-      "@next/swc-linux-arm64-gnu": 14.2.3
-      "@next/swc-linux-arm64-musl": 14.2.3
-      "@next/swc-linux-x64-gnu": 14.2.3
-      "@next/swc-linux-x64-musl": 14.2.3
-      "@next/swc-win32-arm64-msvc": 14.2.3
-      "@next/swc-win32-ia32-msvc": 14.2.3
-      "@next/swc-win32-x64-msvc": 14.2.3
+      "@next/swc-darwin-arm64": 15.5.28
+      "@next/swc-darwin-x64": 15.5.28
+      "@next/swc-linux-arm64-gnu": 15.5.28
+      "@next/swc-linux-arm64-musl": 15.5.28
+      "@next/swc-linux-x64-gnu": 15.5.28
+      "@next/swc-linux-x64-musl": 15.5.28
+      "@next/swc-win32-arm64-msvc": 15.5.28
+      "@next/swc-win32-x64-msvc": 15.5.28
+      sharp: 0.35.6(@types/node@22.5.2)
     transitivePeerDependencies:
       - "@babel/core"
+      - "@types/node"
       - babel-plugin-macros
 
   node-abort-controller@3.1.1: {}
@@ -20617,10 +20997,10 @@ snapshots:
 
   nwsapi@2.2.10: {}
 
-  nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5)):
+  nx@19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15)):
     dependencies:
       "@napi-rs/wasm-runtime": 0.2.4
-      "@nrwl/tao": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      "@nrwl/tao": 19.6.3(@swc/core@1.5.25(@swc/helpers@0.5.15))
       "@yarnpkg/lockfile": 1.1.0
       "@yarnpkg/parsers": 3.0.0-rc.46
       "@zkochan/js-yaml": 0.0.7
@@ -20665,7 +21045,7 @@ snapshots:
       "@nx/nx-linux-x64-musl": 19.6.3
       "@nx/nx-win32-arm64-msvc": 19.6.3
       "@nx/nx-win32-x64-msvc": 19.6.3
-      "@swc/core": 1.5.25(@swc/helpers@0.5.5)
+      "@swc/core": 1.5.25(@swc/helpers@0.5.15)
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -20964,7 +21344,7 @@ snapshots:
   postcss@8.4.31:
     dependencies:
       nanoid: 3.3.7
-      picocolors: 1.0.0
+      picocolors: 1.1.1
       source-map-js: 1.2.0
 
   postcss@8.4.43:
@@ -21211,7 +21591,7 @@ snapshots:
     dependencies:
       react: 18.3.1
 
-  react-email@3.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  react-email@3.0.1(@types/node@22.5.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       "@babel/core": 7.24.5
       "@babel/parser": 7.24.5
@@ -21223,14 +21603,16 @@ snapshots:
       glob: 10.5.0
       log-symbols: 4.1.0
       mime-types: 2.1.35
-      next: 14.2.3(@babel/core@7.24.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      next: 15.5.28(@babel/core@7.24.5)(@types/node@22.5.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       normalize-path: 3.0.0
       ora: 5.4.1
       socket.io: 4.8.4
     transitivePeerDependencies:
       - "@opentelemetry/api"
       - "@playwright/test"
+      - "@types/node"
       - babel-plugin-macros
+      - babel-plugin-react-compiler
       - bufferutil
       - react
       - react-dom
@@ -21548,6 +21930,9 @@ snapshots:
 
   semver@7.6.3: {}
 
+  semver@7.8.6:
+    optional: true
+
   serialize-javascript@6.0.2:
     dependencies:
       randombytes: 2.1.0
@@ -21569,13 +21954,47 @@ snapshots:
 
   shallowequal@1.1.0: {}
 
+  sharp@0.35.6(@types/node@22.5.2):
+    dependencies:
+      "@img/colour": 1.1.0
+      detect-libc: 2.1.2
+      semver: 7.8.6
+    optionalDependencies:
+      "@img/sharp-darwin-arm64": 0.35.6
+      "@img/sharp-darwin-x64": 0.35.6
+      "@img/sharp-freebsd-wasm32": 0.35.6
+      "@img/sharp-libvips-darwin-arm64": 1.3.5
+      "@img/sharp-libvips-darwin-x64": 1.3.5
+      "@img/sharp-libvips-linux-arm": 1.3.5
+      "@img/sharp-libvips-linux-arm64": 1.3.5
+      "@img/sharp-libvips-linux-ppc64": 1.3.5
+      "@img/sharp-libvips-linux-riscv64": 1.3.5
+      "@img/sharp-libvips-linux-s390x": 1.3.5
+      "@img/sharp-libvips-linux-x64": 1.3.5
+      "@img/sharp-libvips-linuxmusl-arm64": 1.3.5
+      "@img/sharp-libvips-linuxmusl-x64": 1.3.5
+      "@img/sharp-linux-arm": 0.35.6
+      "@img/sharp-linux-arm64": 0.35.6
+      "@img/sharp-linux-ppc64": 0.35.6
+      "@img/sharp-linux-riscv64": 0.35.6
+      "@img/sharp-linux-s390x": 0.35.6
+      "@img/sharp-linux-x64": 0.35.6
+      "@img/sharp-linuxmusl-arm64": 0.35.6
+      "@img/sharp-linuxmusl-x64": 0.35.6
+      "@img/sharp-webcontainers-wasm32": 0.35.6
+      "@img/sharp-win32-arm64": 0.35.6
+      "@img/sharp-win32-ia32": 0.35.6
+      "@img/sharp-win32-x64": 0.35.6
+      "@types/node": 22.5.2
+    optional: true
+
   shebang-command@2.0.0:
     dependencies:
       shebang-regex: 3.0.0
 
   shebang-regex@3.0.0: {}
 
-  shell-quote@1.8.1: {}
+  shell-quote@1.11.0: {}
 
   side-channel@1.0.6:
     dependencies:
@@ -21679,8 +22098,6 @@ snapshots:
 
   stdin-discarder@0.3.2: {}
 
-  streamsearch@1.1.0: {}
-
   string-length@4.0.2:
     dependencies:
       char-regex: 1.0.2
@@ -21739,7 +22156,7 @@ snapshots:
     dependencies:
       "@tokenizer/token": 0.3.0
 
-  styled-jsx@5.1.1(@babel/core@7.24.5)(react@18.3.1):
+  styled-jsx@5.1.6(@babel/core@7.24.5)(react@18.3.1):
     dependencies:
       client-only: 0.0.1
       react: 18.3.1
@@ -21814,16 +22231,16 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  terser-webpack-plugin@5.3.10(@swc/core@1.5.25(@swc/helpers@0.5.5))(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5))):
+  terser-webpack-plugin@5.3.10(@swc/core@1.5.25(@swc/helpers@0.5.15))(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15))):
     dependencies:
       "@jridgewell/trace-mapping": 0.3.25
       jest-worker: 27.5.1
       schema-utils: 3.3.0
       serialize-javascript: 6.0.2
       terser: 5.29.2
-      webpack: 5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      webpack: 5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15))
     optionalDependencies:
-      "@swc/core": 1.5.25(@swc/helpers@0.5.5)
+      "@swc/core": 1.5.25(@swc/helpers@0.5.15)
 
   terser@5.29.2:
     dependencies:
@@ -21899,12 +22316,12 @@ snapshots:
 
   ts-dedent@2.2.0: {}
 
-  ts-jest@29.2.5(@babel/core@7.24.3)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.24.3))(jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4)))(typescript@5.5.4):
+  ts-jest@29.2.5(@babel/core@7.24.3)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.24.3))(jest@29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4)))(typescript@5.5.4):
     dependencies:
       bs-logger: 0.2.6
       ejs: 3.1.10
       fast-json-stable-stringify: 2.1.0
-      jest: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4))
+      jest: 29.7.0(@types/node@22.5.2)(ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4))
       jest-util: 29.7.0
       json5: 2.2.3
       lodash.memoize: 4.1.2
@@ -21918,7 +22335,7 @@ snapshots:
       "@jest/types": 29.6.3
       babel-jest: 29.7.0(@babel/core@7.24.3)
 
-  ts-loader@9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5))):
+  ts-loader@9.5.1(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15))):
     dependencies:
       chalk: 4.1.2
       enhanced-resolve: 5.16.0
@@ -21926,9 +22343,9 @@ snapshots:
       semver: 7.6.0
       source-map: 0.7.4
       typescript: 5.5.4
-      webpack: 5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5))
+      webpack: 5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15))
 
-  ts-node@10.9.1(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@6.0.3):
+  ts-node@10.9.1(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@6.0.3):
     dependencies:
       "@cspotcode/source-map-support": 0.8.1
       "@tsconfig/node10": 1.0.9
@@ -21946,9 +22363,9 @@ snapshots:
       v8-compile-cache-lib: 3.0.1
       yn: 3.1.1
     optionalDependencies:
-      "@swc/core": 1.5.25(@swc/helpers@0.5.5)
+      "@swc/core": 1.5.25(@swc/helpers@0.5.15)
 
-  ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.5))(@types/node@22.5.2)(typescript@5.5.4):
+  ts-node@10.9.2(@swc/core@1.5.25(@swc/helpers@0.5.15))(@types/node@22.5.2)(typescript@5.5.4):
     dependencies:
       "@cspotcode/source-map-support": 0.8.1
       "@tsconfig/node10": 1.0.9
@@ -21966,7 +22383,7 @@ snapshots:
       v8-compile-cache-lib: 3.0.1
       yn: 3.1.1
     optionalDependencies:
-      "@swc/core": 1.5.25(@swc/helpers@0.5.5)
+      "@swc/core": 1.5.25(@swc/helpers@0.5.15)
 
   tsconfig-paths@4.2.0:
     dependencies:
@@ -22170,7 +22587,7 @@ snapshots:
 
   webpack-sources@3.2.3: {}
 
-  webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5)):
+  webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15)):
     dependencies:
       "@types/estree": 1.0.5
       "@webassemblyjs/ast": 1.12.1
@@ -22192,7 +22609,7 @@ snapshots:
       neo-async: 2.6.2
       schema-utils: 3.3.0
       tapable: 2.2.1
-      terser-webpack-plugin: 5.3.10(@swc/core@1.5.25(@swc/helpers@0.5.5))(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.5)))
+      terser-webpack-plugin: 5.3.10(@swc/core@1.5.25(@swc/helpers@0.5.15))(webpack@5.94.0(@swc/core@1.5.25(@swc/helpers@0.5.15)))
       watchpack: 2.4.1
       webpack-sources: 3.2.3
     transitivePeerDependencies:
