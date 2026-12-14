@@ -65,6 +65,7 @@ overrides:
   follow-redirects: 1.16.2
   minimatch@5.1.7: 5.1.8
   smol-toml: 1.7.1
+  '@mistralai/mistralai>zod': 4.6.7
   tiptap-extension-global-drag-handle: 0.1.18
 
 patchedDependencies:
@@ -289,7 +290,7 @@ importers:
         version: 7.12.2(@mantine/core@7.12.2(@mantine/hooks@7.12.2(react@18.3.1))(@types/react@18.3.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@mantine/hooks@7.12.2(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@mistralai/mistralai':
         specifier: ^1.2.0
-        version: 1.3.4(zod@3.23.8)
+        version: 1.3.4(zod@4.6.7)
       '@tabler/icons-react':
         specifier: ^3.14.0
         version: 3.14.0(react@18.3.1)
@@ -366,8 +367,8 @@ importers:
         specifier: 0.1.18
         version: 0.1.18
       zod:
-        specifier: ^3.23.8
-        version: 3.23.8
+        specifier: ^4.6.6
+        version: 4.6.7
     devDependencies:
       '@tanstack/eslint-plugin-query':
         specifier: ^5.53.0
@@ -2828,7 +2829,7 @@ packages:
   '@mistralai/mistralai@1.3.4':
     resolution: {integrity: sha512-db5UhCXqH0N05XbXMR/2bSiGKIFUzS6p0sI9Nl2XDmJuDZIm+WRGTlsq60ALwhvKpHcQKzN5L58HIneksRrn9g==}
     peerDependencies:
-      zod: '>= 3'
+      zod: 4.6.7
 
   '@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.2':
     resolution: {integrity: sha512-9bfjwDxIDWmmOKusUcqdS4Rw+SETlp9Dy39Xui9BEGEk19dDwH0jhipwFzEff/pFg95NKymc6TOTbRKcWeRqyQ==}
@@ -8525,9 +8526,6 @@ packages:
     resolution: {integrity: sha512-7ukbu6aQKx34OQ7PfUIxOuAhk2MvyZY/t4/IJsVzy76zuMzfhE74+Dbyp8SHiUJPTPkF0FflP1KVrGJ7gk9IHw==}
     engines: {node: '>=14.13.1'}
 
-  zod@3.23.8:
-    resolution: {integrity: sha512-XBx9AXhXktjUqnepgTiE5flcKIYWi/rme0Eaj+5Y0lftuGBq+jyRu/md4WnuxqgP1ubdpNCsYEYPxrzVHD8d6g==}
-
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
@@ -11296,9 +11294,9 @@ snapshots:
     dependencies:
       langium: 3.0.0
 
-  '@mistralai/mistralai@1.3.4(zod@3.23.8)':
+  '@mistralai/mistralai@1.3.4(zod@4.6.7)':
     dependencies:
-      zod: 3.23.8
+      zod: 4.6.7
 
   '@msgpackr-extract/msgpackr-extract-darwin-arm64@3.0.2':
     optional: true
@@ -17513,7 +17511,5 @@ snapshots:
   zeed-dom@0.10.11:
     dependencies:
       css-what: 6.1.0
-
-  zod@3.23.8: {}
 
   zod@4.6.7: {}
